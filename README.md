@@ -26,7 +26,9 @@ Materials:
 - One 1 uf capacitor - $1.09/lot
 - One 2.54 mm pinheader - $0.10
 
-PCB
+Schematic
 https://cdn.hackclub.com/01a296f0-2b63-7c58-9b5b-79c00be73a22/Screenshot%202026-12-20%20235004.png
-SCHEMATIC
+
+
+PCB
 https://cdn.hackclub.com/01a296f0-2a91-78e0-a9d9-a06adc07feb1/Screenshot%202026-12-20%20235023.png
